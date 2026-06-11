@@ -1,0 +1,4 @@
+minimumReleaseAgeExclude:
+  - '@sxzz.dev/hello-regesta@0.0.0'
+namedRegistries:
+  regesta: https://npm.regesta.dev/

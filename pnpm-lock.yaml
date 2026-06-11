@@ -1,0 +1,30 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@sxzz.dev/hello-regesta':
+        specifier: regesta:^0.0.0
+        version: 0.0.0
+
+packages:
+
+  '@sxzz.dev/hello-regesta@0.0.0':
+    resolution: {integrity: sha256-QuroMjytCyhxD3fhz5BIeucg0HoCX/AFQHnMOkWef50=, tarball: https://npm.regesta.dev/@sxzz.dev/hello-regesta/-/hello-regesta-0.0.0.tgz}
+
+  obug@2.1.2:
+    resolution: {integrity: sha512-AWGB9WFcRXOQs48Z/udjI5ZcZMHXwX8XPByNpOydgcGsDLIzjGizhoMWJyKAWze7AVW/2W1i+/gPX4YtKe5cyg==}
+    engines: {node: '>=12.20.0'}
+
+snapshots:
+
+  '@sxzz.dev/hello-regesta@0.0.0':
+    dependencies:
+      obug: 2.1.2
+
+  obug@2.1.2: {}
